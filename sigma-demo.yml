@@ -196,6 +196,7 @@ pages:
             format:
               kind: number
               formatString: $,.2f
+            description: Column added by tyler-shaffer
           - id: TYqGltxtN4
             formula: '[FCT_SALES/Dt Transaction]'
           - id: FwfFnriIvy
@@ -210,7 +211,7 @@ pages:
           - id: 5MAbcPpnU9
             formula: Sum([Volume Sale] * [Unit Price])
             name: Frontend Revenue
-            description: testing metric
+            description: testing metric metric added by tyler-shaffer
             format:
               kind: number
               formatString: $,.2f
