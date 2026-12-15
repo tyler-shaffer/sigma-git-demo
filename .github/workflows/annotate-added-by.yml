@@ -1,0 +1,51 @@
+name: Annotate added columns and metrics
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - "**.yml"
+      - "**.yaml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: annotate-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  annotate:
+    # Fork PRs get a read-only token, so we can't push back to them.
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.ref }}
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install ruamel.yaml==0.18.10
+
+      - name: Stamp new columns/metrics with the PR author
+        env:
+          BASE_REF: origin/${{ github.event.pull_request.base.ref }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          files=$(git diff --name-only --diff-filter=AM "$BASE_REF"...HEAD -- '*.yml' '*.yaml')
+          [ -z "$files" ] && exit 0
+          python scripts/annotate_added.py "$BASE_REF" "$PR_AUTHOR" $files
+
+      - name: Commit descriptions back to the PR branch
+        env:
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Add 'added by ${PR_AUTHOR}' descriptions to new columns/metrics"
+          git push
