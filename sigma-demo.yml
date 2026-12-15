@@ -29,6 +29,12 @@ pages:
             formula: '[BIG_BUYS_POS/Cost]'
           - id: inode-4oaI2we1tktrsjPGK0u0GS/PRICE
             formula: '[BIG_BUYS_POS/Price]'
+          - id: lUAAFm0gs8
+            formula: '[Cost] * [Quantity]'
+            name: Cogs
+            format:
+              kind: number
+              formatString: $,.2f
           - id: nCGgl4txJS
             formula: ([Price] - [Cost]) * [Quantity]
             name: Profit
@@ -90,6 +96,7 @@ pages:
           - inode-4oaI2we1tktrsjPGK0u0GS/QUANTITY
           - inode-4oaI2we1tktrsjPGK0u0GS/COST
           - inode-4oaI2we1tktrsjPGK0u0GS/PRICE
+          - lUAAFm0gs8
           - nCGgl4txJS
           - lk8LVUsoss
           - inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_TYPE
