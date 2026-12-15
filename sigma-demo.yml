@@ -99,7 +99,7 @@ pages:
           - id: bSMcAH-IVg
             formula: Sum([Profit])
             name: Profit
-            description: 'Profit Calculation metric added by tyler-shaffer'
+            description: Profit Calculation metric added by tyler-shaffer
             format:
               kind: number
               formatString: $,.2f
@@ -137,4 +137,40 @@ pages:
           - inode-4oaI2we1tktrsjPGK0u0GS/CUST_KEY
           - inode-4oaI2we1tktrsjPGK0u0GS/CUSTOMER_NAME
           - inode-4oaI2we1tktrsjPGK0u0GS/CUST_JSON
+      - id: MjlJHhxhJq
+        kind: table
+        source:
+          kind: semantic-view
+          connectionId: a9d45cfe-ff65-4515-8193-a7072602a1ee
+          path:
+            - SE_INTERNAL_DB
+            - BIG_BUYS
+            - BB_SEMANTIC_VIEW
+            - FCT_SALES
+        columns:
+          - id: 5DbaKuYEAJ
+            formula: '[FCT_SALES/Unit Cost]'
+          - id: AU51ayxq6Z
+            formula: '[FCT_SALES/Unit Price]'
+          - id: lAlB-Vy_rU
+            formula: '[FCT_SALES/Volume Sale]'
+          - id: LCF_mCzbcC
+            formula: '[FCT_SALES/Dt Transaction]'
+          - id: 1LboJ7f_77
+            formula: '[FCT_SALES/Id Customer]'
+          - id: '-eneTg8_LE'
+            formula: '[FCT_SALES/Id Order]'
+          - id: dTjJ4Cw791
+            formula: '[FCT_SALES/Id Product]'
+          - id: 0XUyklfKEw
+            formula: '[FCT_SALES/Id Store]'
+        order:
+          - 5DbaKuYEAJ
+          - AU51ayxq6Z
+          - lAlB-Vy_rU
+          - LCF_mCzbcC
+          - 1LboJ7f_77
+          - '-eneTg8_LE'
+          - dTjJ4Cw791
+          - 0XUyklfKEw
 kind: data-model
