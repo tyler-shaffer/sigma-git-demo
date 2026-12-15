@@ -1,0 +1,106 @@
+dataModelId: b199d03a-1506-4c89-aa77-6e725e7de6dd
+name: My Data Model
+schemaVersion: 1
+pages:
+  - id: kDjUw5cCBR
+    name: Page 1
+    elements:
+      - id: PfU6p-hoVO
+        kind: table
+        source:
+          connectionId: a9d45cfe-ff65-4515-8193-a7072602a1ee
+          kind: warehouse-table
+          path:
+            - SE_DEMO_DB
+            - BIG_BUYS
+            - BIG_BUYS_POS
+        columns:
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/ORDER_NUMBER
+            formula: '[BIG_BUYS_POS/Order Number]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/DATE
+            formula: '[BIG_BUYS_POS/Date]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_KEY
+            formula: '[BIG_BUYS_POS/Product Key]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/SKU_NUMBER
+            formula: '[BIG_BUYS_POS/Sku Number]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/QUANTITY
+            formula: '[BIG_BUYS_POS/Quantity]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/COST
+            formula: '[BIG_BUYS_POS/Cost]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/PRICE
+            formula: '[BIG_BUYS_POS/Price]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_TYPE
+            formula: '[BIG_BUYS_POS/Product Type]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_FAMILY
+            formula: '[BIG_BUYS_POS/Product Family]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_LINE
+            formula: '[BIG_BUYS_POS/Product Line]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/BRAND
+            formula: '[BIG_BUYS_POS/Brand]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_NAME
+            formula: '[BIG_BUYS_POS/Product Name]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_TIER
+            formula: '[BIG_BUYS_POS/Product Tier]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/MERCHANT_ID
+            formula: '[BIG_BUYS_POS/Merchant Id]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/STORE_NAME
+            formula: '[BIG_BUYS_POS/Store Name]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/STORE_KEY
+            formula: '[BIG_BUYS_POS/Store Key]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/STORE_TIER
+            formula: '[BIG_BUYS_POS/Store Tier]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/STORE_TIER_ORDER
+            formula: '[BIG_BUYS_POS/Store Tier Order]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/STORE_REGION
+            formula: '[BIG_BUYS_POS/Store Region]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/STORE_STATE
+            formula: '[BIG_BUYS_POS/Store State]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/STORE_CITY
+            formula: '[BIG_BUYS_POS/Store City]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/STORE_ZIP_CODE
+            formula: '[BIG_BUYS_POS/Store Zip Code]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/STORE_LATITUDE
+            formula: '[BIG_BUYS_POS/Store Latitude]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/STORE_LONGITUDE
+            formula: '[BIG_BUYS_POS/Store Longitude]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/COUNTY_NAME
+            formula: '[BIG_BUYS_POS/County Name]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/ZIP_POPULATION
+            formula: '[BIG_BUYS_POS/Zip Population]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/CUST_KEY
+            formula: '[BIG_BUYS_POS/Cust Key]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/CUSTOMER_NAME
+            formula: '[BIG_BUYS_POS/Customer Name]'
+          - id: inode-4oaI2we1tktrsjPGK0u0GS/CUST_JSON
+            formula: '[BIG_BUYS_POS/Cust Json]'
+        order:
+          - inode-4oaI2we1tktrsjPGK0u0GS/ORDER_NUMBER
+          - inode-4oaI2we1tktrsjPGK0u0GS/DATE
+          - inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_KEY
+          - inode-4oaI2we1tktrsjPGK0u0GS/SKU_NUMBER
+          - inode-4oaI2we1tktrsjPGK0u0GS/QUANTITY
+          - inode-4oaI2we1tktrsjPGK0u0GS/COST
+          - inode-4oaI2we1tktrsjPGK0u0GS/PRICE
+          - inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_TYPE
+          - inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_FAMILY
+          - inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_LINE
+          - inode-4oaI2we1tktrsjPGK0u0GS/BRAND
+          - inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_NAME
+          - inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_TIER
+          - inode-4oaI2we1tktrsjPGK0u0GS/MERCHANT_ID
+          - inode-4oaI2we1tktrsjPGK0u0GS/STORE_NAME
+          - inode-4oaI2we1tktrsjPGK0u0GS/STORE_KEY
+          - inode-4oaI2we1tktrsjPGK0u0GS/STORE_TIER
+          - inode-4oaI2we1tktrsjPGK0u0GS/STORE_TIER_ORDER
+          - inode-4oaI2we1tktrsjPGK0u0GS/STORE_REGION
+          - inode-4oaI2we1tktrsjPGK0u0GS/STORE_STATE
+          - inode-4oaI2we1tktrsjPGK0u0GS/STORE_CITY
+          - inode-4oaI2we1tktrsjPGK0u0GS/STORE_ZIP_CODE
+          - inode-4oaI2we1tktrsjPGK0u0GS/STORE_LATITUDE
+          - inode-4oaI2we1tktrsjPGK0u0GS/STORE_LONGITUDE
+          - inode-4oaI2we1tktrsjPGK0u0GS/COUNTY_NAME
+          - inode-4oaI2we1tktrsjPGK0u0GS/ZIP_POPULATION
+          - inode-4oaI2we1tktrsjPGK0u0GS/CUST_KEY
+          - inode-4oaI2we1tktrsjPGK0u0GS/CUSTOMER_NAME
+          - inode-4oaI2we1tktrsjPGK0u0GS/CUST_JSON
+kind: data-model
