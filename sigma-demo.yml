@@ -99,7 +99,7 @@ pages:
           - id: bSMcAH-IVg
             formula: Sum([Profit])
             name: Profit
-            description: 'Profit Calculation '
+            description: 'Profit Calculation metric added by tyler-shaffer'
             format:
               kind: number
               formatString: $,.2f
