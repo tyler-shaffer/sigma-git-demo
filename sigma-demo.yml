@@ -30,7 +30,7 @@ pages:
           - id: WulsVODxag
             formula: '[Cost] * 2'
             name: Cost * 2
-            description: Cost value multiplied by 2, representing double the unit cost for the order line item
+            description: Cost value multiplied by 2, representing double the unit cost for the order line item column added by tyler-shaffer
           - id: inode-4oaI2we1tktrsjPGK0u0GS/PRICE
             formula: '[BIG_BUYS_POS/Price]'
           - id: lUAAFm0gs8
