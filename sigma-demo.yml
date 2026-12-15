@@ -30,7 +30,9 @@ pages:
           - id: WulsVODxag
             formula: '[Cost] * 2'
             name: Cost * 2
-            description: Cost value multiplied by 2, representing double the unit cost for the order line item column added by tyler-shaffer
+            description: >-
+              Cost value multiplied by 2, representing double the unit cost for the order line item column added by
+              tyler-shaffer
           - id: inode-4oaI2we1tktrsjPGK0u0GS/PRICE
             formula: '[BIG_BUYS_POS/Price]'
           - id: lUAAFm0gs8
@@ -93,6 +95,14 @@ pages:
             formula: '[BIG_BUYS_POS/Customer Name]'
           - id: inode-4oaI2we1tktrsjPGK0u0GS/CUST_JSON
             formula: '[BIG_BUYS_POS/Cust Json]'
+        metrics:
+          - id: bSMcAH-IVg
+            formula: Sum([Profit])
+            name: Profit
+            description: 'Profit Calculation '
+            format:
+              kind: number
+              formatString: $,.2f
         order:
           - inode-4oaI2we1tktrsjPGK0u0GS/ORDER_NUMBER
           - inode-4oaI2we1tktrsjPGK0u0GS/DATE
