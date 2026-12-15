@@ -173,4 +173,56 @@ pages:
           - '-eneTg8_LE'
           - dTjJ4Cw791
           - 0XUyklfKEw
+      - id: 5Zjg-uUBlW
+        kind: table
+        source:
+          kind: semantic-view
+          connectionId: a9d45cfe-ff65-4515-8193-a7072602a1ee
+          path:
+            - SE_INTERNAL_DB
+            - BIG_BUYS
+            - BB_SEMANTIC_VIEW
+            - FCT_SALES
+        columns:
+          - id: EZs5H8EIgC
+            formula: '[FCT_SALES/Unit Cost]'
+          - id: CsT-r7vu-_
+            formula: '[FCT_SALES/Unit Price]'
+          - id: lH4LMZwqDo
+            formula: '[FCT_SALES/Volume Sale]'
+          - id: xl34nlslbq
+            formula: '[Volume Sale] * [Unit Cost]'
+            name: Cogs
+            format:
+              kind: number
+              formatString: $,.2f
+            description: Column added by tyler-shaffer
+          - id: TYqGltxtN4
+            formula: '[FCT_SALES/Dt Transaction]'
+          - id: FwfFnriIvy
+            formula: '[FCT_SALES/Id Customer]'
+          - id: i2BZ7anx6A
+            formula: '[FCT_SALES/Id Order]'
+          - id: Wh6KQwl_-B
+            formula: '[FCT_SALES/Id Product]'
+          - id: bGElMdk95C
+            formula: '[FCT_SALES/Id Store]'
+        metrics:
+          - id: 5MAbcPpnU9
+            formula: Sum([Volume Sale] * [Unit Price])
+            name: Frontend Revenue
+            description: testing metric metric added by tyler-shaffer
+            format:
+              kind: number
+              formatString: $,.2f
+        order:
+          - EZs5H8EIgC
+          - CsT-r7vu-_
+          - lH4LMZwqDo
+          - xl34nlslbq
+          - TYqGltxtN4
+          - FwfFnriIvy
+          - i2BZ7anx6A
+          - Wh6KQwl_-B
+          - bGElMdk95C
 kind: data-model
