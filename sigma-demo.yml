@@ -35,6 +35,9 @@ pages:
             format:
               kind: number
               formatString: $,.2f
+          - id: lk8LVUsoss
+            formula: '[Price] * [Quantity]'
+            name: Revenue
           - id: inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_TYPE
             formula: '[BIG_BUYS_POS/Product Type]'
           - id: inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_FAMILY
@@ -88,6 +91,7 @@ pages:
           - inode-4oaI2we1tktrsjPGK0u0GS/COST
           - inode-4oaI2we1tktrsjPGK0u0GS/PRICE
           - nCGgl4txJS
+          - lk8LVUsoss
           - inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_TYPE
           - inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_FAMILY
           - inode-4oaI2we1tktrsjPGK0u0GS/PRODUCT_LINE
