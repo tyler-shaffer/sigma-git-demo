@@ -6,7 +6,9 @@ or metric whose id does not exist in the base gets a description:
     Column added by <user>   /   Metric added by <user>
 An existing description is kept and the stamp is appended to it:
     "Cost of goods sold" -> "Cost of goods sold column added by <user>"
-Items already carrying a stamp are skipped, so reruns are idempotent. Round-trips with ruamel.yaml so the
+Items already carrying a stamp are skipped, so reruns are idempotent.
+Warehouse passthrough columns (formula is just "[Source/Column]", as in a newly
+added table) are skipped: only columns a user built get stamped. Round-trips with ruamel.yaml so the
 diff stays limited to the added description lines.
 """
 import re
@@ -16,6 +18,9 @@ import sys
 from ruamel.yaml import YAML
 
 STAMP = re.compile(r"\b(column|metric) added by \S+\s*$", re.IGNORECASE)
+
+# A column that merely exposes a source column, e.g. "[BIG_BUYS_POS/Order Number]".
+PASSTHROUGH = re.compile(r"^\s*\[[^\]/]+/[^\]]+\]\s*$")
 
 yaml = YAML()
 yaml.preserve_quotes = True
@@ -55,6 +60,8 @@ def annotate(path, base_ref, user):
                 for item in el.get(key, []) or []:
                     if (el.get("id"), item.get("id")) in existing:
                         continue
+                    if key == "columns" and PASSTHROUGH.match(str(item.get("formula") or "")):
+                        continue  # warehouse column, not user-built
                     current = str(item.get("description") or "").strip()
                     if STAMP.search(current):
                         continue  # already stamped
