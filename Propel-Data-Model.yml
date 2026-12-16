@@ -22,6 +22,22 @@ pages:
             formula: '[FCT_SALES/Unit Price]'
           - id: uHFV2Jts4P
             formula: '[FCT_SALES/Volume Sale]'
+          - id: 7fcN14z5Cu
+            formula: '[Unit Price] * [Volume Sale]'
+            name: Revenue
+            format:
+              kind: number
+              formatString: $,.2f
+          - id: 2Dj6QxyWgk
+            formula: '[Unit Cost] * [Volume Sale]'
+            name: COGS
+            format:
+              kind: number
+              formatString: $,.2f
+          - id: ndgQTop5O0
+            formula: '[Revenue] - [COGS]'
+            name: Profit
+            description: Revenue - COGS = Profit
           - id: REiVzZ-Vy9
             formula: '[FCT_SALES/Dt Transaction]'
           - id: 1N07vyWky5
@@ -32,10 +48,21 @@ pages:
             formula: '[FCT_SALES/Id Product]'
           - id: sNAaxkPof-
             formula: '[FCT_SALES/Id Store]'
+        metrics:
+          - id: 7WcQVsM2eS
+            formula: Sum([Profit])
+            name: Total Profit
+            description: Aggregated Profit
+            format:
+              kind: number
+              formatString: $,.2f
         order:
           - Tdr54gOxXr
           - Bc1wADUXrf
           - uHFV2Jts4P
+          - 7fcN14z5Cu
+          - 2Dj6QxyWgk
+          - ndgQTop5O0
           - REiVzZ-Vy9
           - 1N07vyWky5
           - bN1Jev4eoD
