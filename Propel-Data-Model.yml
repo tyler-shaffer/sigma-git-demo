@@ -4,5 +4,41 @@ schemaVersion: 1
 pages:
   - id: rnlcJReusK
     name: Page 1
-    elements: []
+    elements:
+      - id: rGZ2TLHL7K
+        kind: table
+        source:
+          kind: semantic-view
+          connectionId: a9d45cfe-ff65-4515-8193-a7072602a1ee
+          path:
+            - SE_INTERNAL_DB
+            - BIG_BUYS
+            - BB_SEMANTIC_VIEW
+            - FCT_SALES
+        columns:
+          - id: Tdr54gOxXr
+            formula: '[FCT_SALES/Unit Cost]'
+          - id: Bc1wADUXrf
+            formula: '[FCT_SALES/Unit Price]'
+          - id: uHFV2Jts4P
+            formula: '[FCT_SALES/Volume Sale]'
+          - id: REiVzZ-Vy9
+            formula: '[FCT_SALES/Dt Transaction]'
+          - id: 1N07vyWky5
+            formula: '[FCT_SALES/Id Customer]'
+          - id: bN1Jev4eoD
+            formula: '[FCT_SALES/Id Order]'
+          - id: 1Zmva_sPUF
+            formula: '[FCT_SALES/Id Product]'
+          - id: sNAaxkPof-
+            formula: '[FCT_SALES/Id Store]'
+        order:
+          - Tdr54gOxXr
+          - Bc1wADUXrf
+          - uHFV2Jts4P
+          - REiVzZ-Vy9
+          - 1N07vyWky5
+          - bN1Jev4eoD
+          - 1Zmva_sPUF
+          - sNAaxkPof-
 kind: data-model
