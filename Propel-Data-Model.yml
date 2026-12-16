@@ -28,16 +28,18 @@ pages:
             format:
               kind: number
               formatString: $,.2f
+            description: Column added by tyler-shaffer
           - id: 2Dj6QxyWgk
             formula: '[Unit Cost] * [Volume Sale]'
             name: COGS
             format:
               kind: number
               formatString: $,.2f
+            description: Column added by tyler-shaffer
           - id: ndgQTop5O0
             formula: '[Revenue] - [COGS]'
             name: Profit
-            description: Revenue - COGS = Profit
+            description: Revenue - COGS = Profit column added by tyler-shaffer
           - id: REiVzZ-Vy9
             formula: '[FCT_SALES/Dt Transaction]'
           - id: 1N07vyWky5
@@ -52,7 +54,7 @@ pages:
           - id: 7WcQVsM2eS
             formula: Sum([Profit])
             name: Total Profit
-            description: Aggregated Profit
+            description: Aggregated Profit metric added by tyler-shaffer
             format:
               kind: number
               formatString: $,.2f
